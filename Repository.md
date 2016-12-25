@@ -1,4 +1,4 @@
-*** Generic repository
+### Generic repository
 - [A Truly Generic Repository](http://cpratt.co/truly-generic-repository/)
 - [Pagination](http://www.tugberkugurlu.com/archive/clean-better-and-sexier-generic-repository-implementation-for-entity-framework)
 - [Unit of Work provider](https://github.com/digipolisantwerp/dataaccess_aspnetcore/blob/development/src/Digipolis.DataAccess/Uow/UnitOfWorkBase.cs)
